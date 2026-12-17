@@ -1,5 +1,7 @@
 # GreenThumb | Analyse des ventes de plantes
 
+[![Consulter le tableau de bord interactif](https://img.shields.io/badge/Consulter_le_tableau_de_bord_interactif-146345?style=for-the-badge)](https://datastudio.google.com/reporting/c66ea358-2e1f-4233-b05e-fdc8edf0bff8/page/NSD6D)
+
 Quelles plantes les clients commandent-ils le plus souvent ? J’ai construit un tableau de bord dans Looker Studio pour identifier les catégories à surveiller en priorité et étudier les habitudes d’achat.
 
 ## Chiffres clés
